@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="IncidentHub.Api.Tests/IncidentHub.Api.Tests.csproj" />
+  <Project Path="IncidentHub.Api/IncidentHub.Api.csproj" />
+  <Project Path="IncidentHub.Web.Tests/IncidentHub.Web.Tests.csproj" />
+  <Project Path="IncidentHub.Web/IncidentHub.Web.csproj" />
+</Solution>
