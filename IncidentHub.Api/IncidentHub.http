@@ -1,0 +1,28 @@
+@api = http://localhost:5091
+
+### List incidents
+GET {{api}}/api/incidents
+Accept: application/json
+
+### Get one incident with comments
+GET {{api}}/api/incidents/1
+Accept: application/json
+
+### List Critical incidents
+# Expected: only the one Critical seed incident.
+GET {{api}}/api/incidents?severity=Critical
+Accept: application/json
+
+### Create an incident
+POST {{api}}/api/incidents
+Content-Type: application/json
+
+{
+  "title": "Search requests are failing",
+  "description": "Customers receive an error when they search the catalogue.",
+  "severity": "High",
+  "assignedTo": null
+}
+
+### Reset deterministic development data
+POST {{api}}/api/development/reset
